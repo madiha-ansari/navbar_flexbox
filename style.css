@@ -1,0 +1,53 @@
+.container{
+    background-color:gray;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.container div a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+.container div a:hover {
+    color: black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* picture */
+.imagecontainer{
+    display: flex;
+    align-items: center;
+    gap: 2em;
+
+    
+}
+.imagecontainer div img{
+    height: 250px;
+    width: 250px;
+    padding-left:40px;
+    padding-top: 20px;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+
+
